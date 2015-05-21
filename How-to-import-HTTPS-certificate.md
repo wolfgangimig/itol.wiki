@@ -5,9 +5,15 @@ The packaged Java VM inside ITOL might not trust the HTTPS certificate of your R
 * Copy keytool.exe into 
 
 
-        C:\Users\yourname\AppData\Local\Issue Tracker Addin for Microsoft Outlook\runtime\jre\bin
+        C:\Users\yourname\AppData\Local\Issue Tracker for Microsoft Outlook 32bit\runtime\bin
+or for 64bit installations
 
-* Open Command Prompt window and change directory to C:\Users\yourname\AppData\Local\Issue Tracker Addin for Microsoft Outlook\runtime\jre\bin
+        C:\Users\yourname\AppData\Local\Issue Tracker for Microsoft Outlook 64bit\runtime\bin
+
+* Open Command Prompt window and change directory to 
+
+        C:\Users\yourname\AppData\Local\Issue Tracker for Microsoft Outlook xxbit\runtime\bin
+
 * Execute 
 
 
