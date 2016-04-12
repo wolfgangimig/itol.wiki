@@ -11,7 +11,7 @@ In order to compile and debug ITOL, go through the following steps.
 * Choose destination directory, e.g. c:\git
 * Clone ITOL by executing git clone https://github.com/wolfgangimig/itol.git
 * A directory c:\git\itol should have been created that contains the Java projects
-![Git clone ITOL](git-clone-itol.png)
+![Git clone ITOL](https://github.com/wolfgangimig/itol/wiki/Developer-Information/git-clone-itol.png)
 
 
 ### Import into Eclipse
@@ -20,9 +20,9 @@ In order to compile and debug ITOL, go through the following steps.
 * Click "Workbench" in the upper right corner
 * Click "File - Import..."
 * Select "Gradle (STS) Project"
-![Gradle import1](gradle-import1.png)
+![Gradle import1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import1.png)
 * "Next >"
 * Enter "C:\git\itol\itol-redmine" as "Root folder"
 * Click "Build Model"
 * Check "itol-redmine"
-![Gradle import1](gradle-import2.png)
+![Gradle import1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import2.png)
