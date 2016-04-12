@@ -1,7 +1,6 @@
 In order to compile and debug ITOL, go through the following steps.
 
 ## Required Development Tools
-* Java 8 JRE or [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * [Eclipse](https://eclipse.org/downloads/) IDE for Java Development 
 * [GIT](https://git-scm.com/download/win) (Only command line utility "git-bash" required)
 * [Gradle Eclipse Plugin](https://marketplace.eclipse.org/content/gradle-sts-integration-eclipse)
