@@ -68,3 +68,6 @@ In order to compile and debug ITOL, go through the following steps.
 
 * Close Outlook
 * Execute configuration "itol-redmine"
+* Start Outlook
+* You should see a new icon in Outlook's toolbar
+![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/issue-icon.png)
