@@ -1,12 +1,12 @@
 In order to compile and debug ITOL, go through the following steps.
 
-### Required Development Tools
+## Required Development Tools
 * [Eclipse](https://eclipse.org/downloads/) IDE for Java Development 
 * [GIT](https://git-scm.com/download/win)
 * [Gradle Eclipse Plugin](https://marketplace.eclipse.org/content/gradle-sts-integration-eclipse)
 
 
-### Download ITOL Projects from GitHub.
+## Download ITOL Projects from GitHub.
 * Start git-bash.exe
 * Choose destination directory, e.g. c:\git
 * Clone ITOL by executing git clone https://github.com/wolfgangimig/itol.git
@@ -14,15 +14,45 @@ In order to compile and debug ITOL, go through the following steps.
 ![Git clone ITOL](https://github.com/wolfgangimig/itol/wiki/Developer-Information/git-clone-itol.png)
 
 
-### Import into Eclipse
+## Import into Eclipse
 * Start Eclipse
 * Select a new workspace, e.g. c:\workspace_itol
 * Click "Workbench" in the upper right corner
 * Click "File - Import..."
 * Select "Gradle (STS) Project"
 ![Gradle import1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import1.png)
+
 * "Next >"
 * Enter "C:\git\itol\itol-redmine" as "Root folder"
 * Click "Build Model"
 * Check "itol-redmine"
-![Gradle import1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import2.png)
+![Gradle import2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import2.png)
+
+* "Finish"
+![Gradle import3](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import3.png)
+
+## Create Debug Configurations
+### Run or Debug ITOL
+* Select "Run - Run Configurations..."
+* Select "Java Application"
+* Click the "new" button
+* Enter on tab "Main": "Name" = itol-redmine, "Project" = itol-redmine, "Main class" = com.wilutions.redmineaddin.IssueApplication
+* Click "Apply"
+![run-config1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config1.png)
+
+### Register ITOL
+* Click the "copy" button or select "Duplicate" in context menu of "itol-redmine" entry in the left tree view.
+* Enter on tab "Main": "Name" = itol-redmine register
+* Enter on tab "Arguments": "Program arguments" = /RegisterServer user
+* Click "Apply"
+![run-config2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config2.png)
+
+### Un-register ITOL
+* Click the "copy" button or select "Duplicate" in context menu of "itol-redmine" entry in the left tree view.
+* Enter on tab "Main": "Name" = itol-redmine unregister
+* Enter on tab "Arguments": "Program arguments" = /UnregisterServer user
+* Click "Apply"
+![run-config2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config2.png)
+
+
+
