@@ -11,7 +11,7 @@ In order to compile and debug ITOL, go through the following steps.
 * Choose destination directory, e.g. c:\git
 * Clone ITOL by executing git clone https://github.com/wolfgangimig/itol.git
 * A directory c:\git\itol should have been created that contains the Java projects
-
+![Git clone ITOL](git-clone-itol.png)
 
 
 ### Import into Eclipse
