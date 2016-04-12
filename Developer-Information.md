@@ -64,7 +64,7 @@ In order to compile and debug ITOL, go through the following steps.
 
 ## Debug ITOL
 * Register ITOL by executing configuration "itol-redmine register"
-![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/organize-debug2.png)
+![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/debug-register.png)
 
 * Close Outlook
 * Execute configuration "itol-redmine"
