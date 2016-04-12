@@ -59,8 +59,6 @@ In order to compile and debug ITOL, go through the following steps.
 * Enter on tab "Arguments": "Program arguments" = /UnregisterServer user
 * Click "Apply"
 
-![run-config2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config2.png)
-
 
 ### Organize Debug Favorites
 * Click drop-down button next to toolbar icon "Debug As...", select "Organize Favorites..."
