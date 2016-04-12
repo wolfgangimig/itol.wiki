@@ -19,6 +19,10 @@ In order to compile and debug ITOL, go through the following steps.
 * Select a new workspace, e.g. c:\workspace_itol
 * Click "Workbench" in the upper right corner
 * Click "File - Import..."
-* Select "Gradle (STS) Project", "Next >"
+* Select "Gradle (STS) Project"
+![Gradle import1](gradle-import1.png)
+* "Next >"
 * Enter "C:\git\itol\itol-redmine" as "Root folder"
 * Click "Build Model"
+* Check "itol-redmine"
+![Gradle import1](gradle-import2.png)
