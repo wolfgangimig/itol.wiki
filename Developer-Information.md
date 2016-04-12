@@ -11,6 +11,7 @@ In order to compile and debug ITOL, go through the following steps.
 * Choose destination directory, e.g. c:\git
 * Clone ITOL by executing git clone https://github.com/wolfgangimig/itol.git
 * A directory c:\git\itol should have been created that contains the Java projects
+
 ![Git clone ITOL](https://github.com/wolfgangimig/itol/wiki/Developer-Information/git-clone-itol.png)
 
 
@@ -20,15 +21,18 @@ In order to compile and debug ITOL, go through the following steps.
 * Click "Workbench" in the upper right corner
 * Click "File - Import..."
 * Select "Gradle (STS) Project"
+
 ![Gradle import1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import1.png)
 
 * "Next >"
 * Enter "C:\git\itol\itol-redmine" as "Root folder"
 * Click "Build Model"
 * Check "itol-redmine"
+
 ![Gradle import2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import2.png)
 
 * "Finish"
+
 ![Gradle import3](https://github.com/wolfgangimig/itol/wiki/Developer-Information/gradle-import3.png)
 
 ## Create Debug Configurations
@@ -38,6 +42,7 @@ In order to compile and debug ITOL, go through the following steps.
 * Click the "new" button
 * Enter on tab "Main": "Name" = itol-redmine, "Project" = itol-redmine, "Main class" = com.wilutions.redmineaddin.IssueApplication
 * Click "Apply"
+
 ![run-config1](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config1.png)
 
 ### Register ITOL
@@ -45,6 +50,7 @@ In order to compile and debug ITOL, go through the following steps.
 * Enter on tab "Main": "Name" = itol-redmine register
 * Enter on tab "Arguments": "Program arguments" = /RegisterServer user
 * Click "Apply"
+
 ![run-config2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config2.png)
 
 ### Un-register ITOL
@@ -52,22 +58,27 @@ In order to compile and debug ITOL, go through the following steps.
 * Enter on tab "Main": "Name" = itol-redmine unregister
 * Enter on tab "Arguments": "Program arguments" = /UnregisterServer user
 * Click "Apply"
+
 ![run-config2](https://github.com/wolfgangimig/itol/wiki/Developer-Information/run-config2.png)
 
 
 ### Organize Debug Favorites
 * Click drop-down button next to toolbar icon "Debug As...", select "Organize Favorites..."
+
 ![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/organize-debug.png)
 
 * Add all debug configurations
+
 ![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/organize-debug2.png)
 
 ## Debug ITOL
 * Register ITOL by executing configuration "itol-redmine register"
+
 ![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/debug-register.png)
 
 * Close Outlook
 * Execute configuration "itol-redmine"
 * Start Outlook
 * You should see a new icon in Outlook's toolbar
+
 ![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/issue-icon.png)
