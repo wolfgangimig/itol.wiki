@@ -4,7 +4,7 @@ In order to compile and debug ITOL, go through the following steps.
 * [Eclipse](https://eclipse.org/downloads/) IDE for Java Development 
 * [GIT](https://git-scm.com/download/win) (Only command line utility "git-bash" required)
 * [Gradle Eclipse Plugin](https://marketplace.eclipse.org/content/gradle-sts-integration-eclipse)
-
+* [WiX Toolset](http://wixtoolset.org/)
 
 ## Download ITOL Projects from GitHub.
 * Start git-bash.exe
@@ -80,3 +80,11 @@ In order to compile and debug ITOL, go through the following steps.
 * You should see ITOL's icon in Outlook's toolbar
 
 ![Organize debug](https://github.com/wolfgangimig/itol/wiki/Developer-Information/issue-icon.png)
+
+## Create MSI package
+* Execute ANT script deploy/deploy.xml in project itol-redmine.
+
+More information about this technique can be found here:
+* https://docs.oracle.com/javafx/2/deployment/self-contained-packaging.htm
+* https://github.com/wolfgangimig/joa/wiki/How-To:-Create-a-Windows-Installer-MSI-File
+
