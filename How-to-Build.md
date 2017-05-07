@@ -51,6 +51,11 @@ Hint: if you start Outlook before ITOL, it is started as command line applicatio
 ## Unregister ITOL
 To unregister ITOL, execute configuration "IssueApplication Unregister". 
 
+## Create a MSI Setup
+* Execute with ANT: itol-redmine/deploy/deploy.xml.
+* More information can be found here: https://github.com/wolfgangimig/joa/wiki/How-To:-Create-a-Windows-Installer-MSI-File
+
+
 
 
 
