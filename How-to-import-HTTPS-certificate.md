@@ -1,6 +1,6 @@
 The packaged Java VM inside ITOL might not trust the HTTPS certificate of your Redmine server. Go through this steps to import the certificate.
 
-* Download [keytool.exe](https://github.com/wolfgangimig/itol/blob/master/deploy/utils/keytool.exe)
+* Download [keytool.exe](https://github.com/wolfgangimig/itol/blob/master/deploy/utils/keytool.exe?raw=true)
 
 * Copy keytool.exe into 
 
